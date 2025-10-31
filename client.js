@@ -18,7 +18,7 @@ ws.on("message", (data) => {
   console.log("📩 Message:", data.toString());
 });
 
-// On close
+// On close to
 ws.on("close", () => {
   console.log("❌ Connection closed");
 });
